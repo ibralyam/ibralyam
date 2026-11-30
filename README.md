@@ -71,7 +71,7 @@ Each ROM comes as an all-in-one TWRP flashable zip that installs in this order:
 
 The installer prints progress and checks every image before it writes.
 
-ROMs: RisingOS, RestlessOS, LineageOS, AxionOS, crDroid, InfinityX, PixelOS, DerpFest, Sakura, Clover, Evolution X, and AlphaDroid.
+ROMs: RisingOS, RestlessOS, LineageOS, AxionOS, crDroid, InfinityX, PixelOS, DerpFest, Sakura, Evolution X, and AlphaDroid.
 
 Downloads are on the Releases page of each repository.
 
