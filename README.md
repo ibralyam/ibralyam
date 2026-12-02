@@ -13,7 +13,7 @@ I study telecommunication access networks. Android is my hobby.
 | [TWRP-A50](https://github.com/ibralyam/TWRP-A50) | Hybrid TWRP 3.7.1_12 with a C installer | Boots and works on an A50 |
 | [A50-ROM](https://github.com/ibralyam/A50-ROM) | All in one flashable ROM zips, one repo for every ROM | 10 ROMs listed |
 | [A50-UDFPS-AOSP](https://github.com/ibralyam/A50-UDFPS-AOSP) | Fingerprint (FOD) research on AOSP ROMs | Enrollment still fails |
-| [FPRG Builder](https://github.com/ibralyam/fprg-builder) | Browser chat app that makes Flowgorithm files | Live |
+| [FPRG Builder](https://github.com/ibralyam/fprg-builder) | Simple AI for create, edit, and export Flowgorithm (.fprg) flowcharts with live previews | Live |
 | [StatusBar Hider](https://github.com/Xposed-Modules-Repo/io.github.ibralyam.sbhider) | Xposed and LSPosed module, hides the status bar per app | Tested on AOSP and One UI |
 
 ### TWRP for Galaxy A50
