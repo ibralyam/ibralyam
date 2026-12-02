@@ -10,7 +10,7 @@ I study telecommunication access networks. Android is my hobby.
 
 | Project | What it is | Status |
 | --- | --- | --- |
-| [TWRP-A50](https://github.com/ibralyam/TWRP-A50) | Hybrid TWRP 3.7.1_12 with a C installer | Boots and works on a A50 |
+| [TWRP-A50](https://github.com/ibralyam/TWRP-A50) | Hybrid TWRP 3.7.1_12 with a C installer | Boots and works on an A50 |
 | [A50-ROM](https://github.com/ibralyam/A50-ROM) | All in one flashable ROM zips, one repo for every ROM | 10 ROMs listed |
 | [A50-UDFPS-AOSP](https://github.com/ibralyam/A50-UDFPS-AOSP) | Fingerprint (FOD) research on AOSP ROMs | Enrollment still fails |
 | [FPRG Builder](https://github.com/ibralyam/fprg-builder) | Browser chat app that makes Flowgorithm files | Live |
