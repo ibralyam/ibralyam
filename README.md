@@ -14,7 +14,7 @@ I study telecommunication access networks. Android is my hobby.
 | [A50-ROM](https://github.com/ibralyam/A50-ROM) | All in one flashable ROM zips, one repo for every ROM | 10 ROMs listed |
 | [A50-UDFPS-AOSP](https://github.com/ibralyam/A50-UDFPS-AOSP) | Fingerprint (FOD) research on AOSP ROMs | Enrollment still fails |
 | [FPRG Builder](https://github.com/ibralyam/fprg-builder) | Browser chat app that makes Flowgorithm files | Live |
-| [StatusBar Hider](https://github.com/Xposed-Modules-Repo/io.github.ibralyam.sbhider) | Xposed and LSPosed module, hides the status bar per app | Tested on AOSP and One UI only |
+| [StatusBar Hider](https://github.com/Xposed-Modules-Repo/io.github.ibralyam.sbhider) | Xposed and LSPosed module, hides the status bar per app | Tested on AOSP and One UI |
 
 ### Hybrid TWRP for Galaxy A50
 
