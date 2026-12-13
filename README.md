@@ -142,15 +142,3 @@ Hides the status bar per app on Android 12 to 16. It helps reduce OLED burn-in.
 The bar shows briefly when you swipe from the top edge, then hides again after 3 seconds.
 I tested it only on an AOSP ROM and a One UI ROM.
 
-## Known issues on A50 AOSP ROMs
-
-These do not work on AOSP ROMs for this phone:
-
-- Fingerprint (FOD). See the research above.
-- Vibration
-- Ultrawide camera
-- Macro camera
-
-## Contact
-
-Telegram: [t.me/ibralyam](https://t.me/ibralyam)
